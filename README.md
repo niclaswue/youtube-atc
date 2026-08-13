@@ -2,9 +2,6 @@
 
 Python code for our paper "Can YouTube Stream Recordings Improve Automatic Speech Recognition for Air Traffic Control?"
 
-
-NOTE: This repository is not finalized. Things may break or change in the future.
-
 ## Usage
 Create a conda environment and install the necessary dependencies:
 ```bash
